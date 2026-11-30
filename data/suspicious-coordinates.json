@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-09T01:17:08.497Z",
+  "generatedAt": "2026-11-30T02:48:11.903Z",
   "rules": {
     "isolatedStopMinLegKm": 3,
     "isolatedStopMaxBypassKm": 3,
@@ -8,8 +8,8 @@
     "longSegmentMinKm": 10
   },
   "summary": {
-    "routesScanned": 1134,
-    "stopsScanned": 30586,
+    "routesScanned": 1132,
+    "stopsScanned": 30442,
     "findings": 3,
     "isolatedStops": 3,
     "longSegments": 0
@@ -115,8 +115,8 @@
         "sequence": 9,
         "name": "臺北市文山區景興路15號前",
         "address": "臺北市文山區景興路15號前",
-        "longitude": 121.5547173,
-        "latitude": 24.9980293
+        "longitude": 121.543255,
+        "latitude": 25.002976
       },
       "previousStop": {
         "id": "tpe-wenshan-5af58bfd74-stop-8",
@@ -135,10 +135,10 @@
         "latitude": 24.9986438
       },
       "metrics": {
-        "previousDistanceKm": 1.009,
-        "nextDistanceKm": 0.973,
+        "previousDistanceKm": 0.684,
+        "nextDistanceKm": 0.516,
         "bypassDistanceKm": 0.188,
-        "detourRatio": 10.561
+        "detourRatio": 6.392
       }
     }
   ]
