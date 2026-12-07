@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T02:48:11.903Z",
+  "generatedAt": "2026-12-07T02:43:31.175Z",
   "rules": {
     "isolatedStopMinLegKm": 3,
     "isolatedStopMaxBypassKm": 3,
@@ -8,8 +8,8 @@
     "longSegmentMinKm": 10
   },
   "summary": {
-    "routesScanned": 1132,
-    "stopsScanned": 30442,
+    "routesScanned": 1133,
+    "stopsScanned": 30533,
     "findings": 3,
     "isolatedStops": 3,
     "longSegments": 0
