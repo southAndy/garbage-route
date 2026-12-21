@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T09:35:22.043Z",
-  "lastCheckedAt": "2026-12-14T09:35:22.043Z",
+  "generatedAt": "2026-12-21T00:32:34.649Z",
+  "lastCheckedAt": "2026-12-21T00:32:34.649Z",
   "totals": {
     "routes": 1133,
-    "stops": 30533,
+    "stops": 30536,
     "districts": 41
   },
   "sources": {
     "TPE": {
       "url": "https://data.taipei/api/dataset/6bb3304b-4f46-4bb0-8cd1-60c66dcd1cae/resource/a6e90031-7ec4-4089-afb5-361a4efe7202/download",
-      "checksum": "618e6bd59dd32ef904c70cac4d01108b2fb1423bf1c2a73d65b200d3b7479b21",
+      "checksum": "fed61eba161a05a38f6060b3992ad7f1c0bc39a6579e7428664fc1c3bf82fe7e",
       "etag": null,
       "lastModified": null,
       "routes": 486,
@@ -19,11 +19,11 @@
     },
     "NTP": {
       "url": "https://data.ntpc.gov.tw/api/datasets/edc3ad26-8ae7-4916-a00b-bc6048d19bf8/csv/file",
-      "checksum": "4d90b731f57b64a55a71dd10038003cec08d303957b5640f1a6ce364a94ef9a0",
+      "checksum": "abea448785ceb106ccdaf1bd064c80e72252987036a88dd35442036361cfab46",
       "etag": null,
       "lastModified": null,
       "routes": 647,
-      "stops": 26521,
+      "stops": 26524,
       "districts": 29
     }
   }
