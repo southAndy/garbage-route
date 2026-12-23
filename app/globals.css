@@ -484,7 +484,12 @@ select { appearance:none; padding-right:36px; cursor:pointer; }
 .district-index li a:hover, .related-routes li a:hover { border-color:var(--green); color:var(--green); }
 .district-index li small, .related-routes li small { color:var(--muted); font-size:11px; }
 .related-routes > p:last-child { margin:20px 0 0; }.related-routes > p:last-child a { color:var(--green); font-weight:600; }
-@media (max-width: 760px) { .breadcrumb { padding:8px 15px; }.hub { padding:24px 18px 48px; }.district-index, .related-routes { padding:35px 18px 44px; } }
+.home-overview { padding:50px max(5vw,35px) 46px; background:var(--paper); border-top:1px solid var(--line); }
+.home-overview h2 { margin:0 0 16px; font-family:var(--font-serif),"Noto Serif TC",serif; font-size:26px; line-height:1.4; }
+.home-overview > p:not(.eyebrow) { max-width:720px; margin:0 0 12px; color:var(--muted); font-size:15px; line-height:1.8; }
+.home-overview > .home-overview-links { display:flex; flex-wrap:wrap; gap:8px 24px; margin:20px 0 0; }
+.home-overview-links a { display:inline-flex; align-items:center; min-height:44px; color:var(--green); font-weight:600; text-decoration:none; }.home-overview-links a:hover { text-decoration:underline; }
+@media (max-width: 760px) { .breadcrumb { padding:8px 15px; }.hub { padding:24px 18px 48px; }.district-index, .related-routes { padding:35px 18px 44px; }.home-overview { padding:35px 18px 32px; }.home-overview h2 { font-size:22px; } }
 
 /* Contextual feedback */
 .header-actions { display:flex; align-items:center; gap:16px; }
