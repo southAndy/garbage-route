@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T00:32:34.649Z",
-  "lastCheckedAt": "2026-12-21T00:32:34.649Z",
+  "generatedAt": "2026-12-28T01:24:20.091Z",
+  "lastCheckedAt": "2026-12-28T01:24:20.091Z",
   "totals": {
     "routes": 1133,
     "stops": 30536,
@@ -19,7 +19,7 @@
     },
     "NTP": {
       "url": "https://data.ntpc.gov.tw/api/datasets/edc3ad26-8ae7-4916-a00b-bc6048d19bf8/csv/file",
-      "checksum": "abea448785ceb106ccdaf1bd064c80e72252987036a88dd35442036361cfab46",
+      "checksum": "2c69f94475e699575255a7b2790d880aca06f8a3cd8b94950cc7514d7bab1433",
       "etag": null,
       "lastModified": null,
       "routes": 647,
